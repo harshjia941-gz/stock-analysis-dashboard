@@ -1,0 +1,132 @@
+{
+  "date": "2026-04-30",
+  "analysis_time": "2026-04-30T15:08:00-07:00",
+  "info_coverage": {
+    "from": "2026-03-01",
+    "to": "2026-04-30"
+  },
+  "queries": [
+    {
+      "query": "gold price April 2026 record high rally latest",
+      "timestamp": "2026-04-30T15:10:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Is the gold rally over? 3 things to consider now", "url": "https://www.cbsnews.com/news/is-gold-rally-over-april-2026/", "source": "CBS News", "publish_date": "2026-04-03", "stance": "neutral"},
+        {"title": "Gold price predictions from J.P. Morgan", "url": "https://www.jpmorgan.com/insights/global-research/commodities/gold-prices", "source": "JPMorgan", "publish_date": "2026-04", "stance": "bullish"},
+        {"title": "Gold Price Forecast & Predictions", "url": "https://www.litefinance.org/blog/analysts-opinions/gold-price-prediction-forecast/", "source": "LiteFinance", "publish_date": "2026-04-30", "stance": "neutral"},
+        {"title": "Gold price could see $8000 on de-dollarization", "url": "https://www.mining.com/gold-price-could-see-8000-on-de-dollarization-deutsche-bank-projects/", "source": "Mining.com/DB", "publish_date": "2026", "stance": "bullish"},
+        {"title": "Analyst who predicted record gold prices resets target", "url": "https://www.thestreet.com/investing/analyst-who-predicted-gold-rally-sets-shocking-new-price-target", "source": "TheStreet", "publish_date": "2026", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "US dollar DXY collapse 2026 April treasury yields",
+      "timestamp": "2026-04-30T15:11:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Treasury Yields Rise in Second Month of Iran War", "url": "https://www.barrons.com/livecoverage/stock-market-news-today-043026/", "source": "Barron's", "publish_date": "2026-04-30", "stance": "neutral"},
+        {"title": "US Dollar's 2026 Decline: More Cyclical Than Structural", "url": "https://www.investing.com/analysis/us-dollars-2026-decline-more-cyclical-than-structural-200675481", "source": "Investing.com", "publish_date": "2026-04", "stance": "neutral"},
+        {"title": "Why Is the U.S. Dollar Declining?", "url": "https://www.schwab.com/learn/story/us-dollar", "source": "Charles Schwab", "publish_date": "2026-04", "stance": "bearish_usd"},
+        {"title": "The Dollar Is Still King—But Treasury Bonds Have Lost Their Crown", "url": "https://www.library.hbs.edu/working-knowledge/dollar-is-still-king-but-treasury-bonds-have-lost-their-crown", "source": "HBS", "publish_date": "2026-04-15", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "Federal Reserve interest rate April 2026 Powell inflation expectations",
+      "timestamp": "2026-04-30T15:12:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Fed holds rates steady but with highest level of dissent since 1992", "url": "https://www.cnbc.com/2026/04/29/fed-interest-rate-decision-april-2026.html", "source": "CNBC", "publish_date": "2026-04-29", "stance": "neutral"},
+        {"title": "Powell era ends with rates on hold", "url": "https://www.reuters.com/business/fed-likely-hold-rates-steady-what-may-be-last-meeting-powell-era-2026-04-29/", "source": "Reuters", "publish_date": "2026-04-29", "stance": "neutral"},
+        {"title": "Fed keeps interest rates steady as Iran war fuels inflation", "url": "https://www.nbcnews.com/business/economy/powell-fed-meeting-interest-rates-rcna342520", "source": "NBC News", "publish_date": "2026-04-29", "stance": "neutral"},
+        {"title": "April 2026 Fed & Rates Call Update - MUFG", "url": "https://www.mufgresearch.com/rates/april-2026-fed-rates-call-update/", "source": "MUFG", "publish_date": "2026-04", "stance": "hawkish"}
+      ]
+    },
+    {
+      "query": "oil price crude Brent WTI April 2026 Strait of Hormuz Iran war",
+      "timestamp": "2026-04-30T15:13:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Goldman Sachs lifts oil price forecasts", "url": "https://www.reuters.com/business/energy/analysts-reassess-oil-price-estimates-iran-conflict-disrupts-markets-2026-04-27/", "source": "Reuters/Goldman", "publish_date": "2026-04-27", "stance": "bullish"},
+        {"title": "Oil's 8-day climb back to Iran-war highs", "url": "https://www.businessinsider.com/oil-price-today-brent-wti-iran-war-blockade-peace-deal-2026-4", "source": "Business Insider", "publish_date": "2026-04", "stance": "bullish"},
+        {"title": "Oil outlook: Prolonged Iran war", "url": "https://www.business-standard.com/amp/markets/commodities/oil-market-outlook-2026-strait-of-hormuz-disruption-brent-forecast-iran-war-126042900096_1.html", "source": "Business Standard", "publish_date": "2026-04-29", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "Iran war Strait of Hormuz closure April 2026 latest escalation",
+      "timestamp": "2026-04-30T15:14:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "When will Strait of Hormuz be safe again?", "url": "https://www.aljazeera.com/features/2026/4/28/when-will-strait-of-hormuz-be-safe-for-commercial-shipping-again", "source": "Al Jazeera", "publish_date": "2026-04-28", "stance": "neutral"},
+        {"title": "2026 Strait of Hormuz crisis - Wikipedia", "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis", "source": "Wikipedia", "publish_date": "2026-04", "stance": "neutral"},
+        {"title": "Iran attacks ships in Hormuz Strait", "url": "https://www.npr.org/2026/04/22/nx-s1-5795405/iran-middle-east-updates", "source": "NPR", "publish_date": "2026-04-22", "stance": "neutral"},
+        {"title": "Iran Update Special Report - ISW", "url": "https://understandingwar.org/research/middle-east/iran-update-special-report-april-19-2026/", "source": "ISW", "publish_date": "2026-04-19", "stance": "pro-US/Israel"}
+      ]
+    },
+    {
+      "query": "gold central bank buying 2026 China Russia reserves de-dollarization",
+      "timestamp": "2026-04-30T15:15:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Gold price could see $8000 on de-dollarization", "url": "https://www.mining.com/gold-price-could-see-8000-on-de-dollarization-deutsche-bank-projects/", "source": "Mining.com/DB", "publish_date": "2026", "stance": "bullish"},
+        {"title": "Central Banks Keep Buying Gold", "url": "https://startupfortune.com/central-banks-keep-buying-gold-as-de-dollarization-accelerates/", "source": "Startup Fortune", "publish_date": "2026", "stance": "bullish"},
+        {"title": "Gold Overtakes Treasuries", "url": "https://markets.financialcontent.com/stocks/article/marketminute-2026-4-3-gold-overtakes-treasuries-the-new-global-reserve-reality", "source": "Financial Content", "publish_date": "2026-04-03", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "gold ETF inflows outflows 2026 April institutional demand",
+      "timestamp": "2026-04-30T15:16:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Eastern inflows counterbalance Western outflows - WGC", "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/04", "source": "World Gold Council", "publish_date": "2026-04", "stance": "neutral"},
+        {"title": "Monthly Gold Monitor - State Street", "url": "https://www.ssga.com/library-content/products/fund-docs/etfs/us/insights-investment-ideas/monthly-gold-monitor.pdf", "source": "SSGA", "publish_date": "2026-04", "stance": "neutral"},
+        {"title": "The Largest Gold ETF Outflow Ever", "url": "https://goldsilver.com/industry-news/goldsilver-news/the-largest-gold-etf-outflow-ever-but-china-disagrees/", "source": "GoldSilver", "publish_date": "2026-04", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "gold physical demand jewelry coins bars 2026 India China",
+      "timestamp": "2026-04-30T15:17:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Gold Demand Trends: India Focus Q1 2026", "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-india-focus-q1-2026", "source": "WGC", "publish_date": "2026-Q1", "stance": "neutral"},
+        {"title": "Gold Bar & Coin Demand Hits Record Q1 2026 High", "url": "https://discoveryalert.com.au/gold-demand-bar-coin-physical-investment-china-2026/", "source": "Discovery Alert", "publish_date": "2026", "stance": "bullish"},
+        {"title": "India gold discounts hit near-decade high", "url": "https://www.kitco.com/news/off-the-wire/2026-03-13/india-gold-discounts-hit-near-decade-high-mideast-tensions-lift-china.html", "source": "KITCO", "publish_date": "2026-03-13", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "gold mining production supply 2026 output forecast",
+      "timestamp": "2026-04-30T15:18:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Supply - World Gold Council", "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q1-2026/supply", "source": "WGC", "publish_date": "2026-Q1", "stance": "neutral"},
+        {"title": "Has Global Gold Production Really Peaked?", "url": "https://ceoworld.biz/2026/04/21/has-global-gold-production-really-peaked-or-is-a-new-supply-cycle-beginning/", "source": "CEO World", "publish_date": "2026-04-21", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "gold price correction April 2026 pullback from ATH $5595",
+      "timestamp": "2026-04-30T15:19:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "What History Shows About Buying Gold After a Pullback", "url": "https://goldsilver.com/industry-news/article/what-history-shows-about-buying-gold-after-a-pullback/", "source": "GoldSilver", "publish_date": "2026", "stance": "bullish"},
+        {"title": "Current price of gold: April 28, 2026", "url": "https://fortune.com/article/current-price-of-gold-04-28-2026/", "source": "Fortune", "publish_date": "2026-04-28", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "gold bear case risks correction overvalued bubble 2026",
+      "timestamp": "2026-04-30T15:20:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "A million-dollar gold bear emerges", "url": "https://www.cnbc.com/2026/04/29/a-million-dollar-gold-bear-emerges-ahead-of-the-fed-decision.html", "source": "CNBC", "publish_date": "2026-04-29", "stance": "bearish"},
+        {"title": "Gold: correction risk rising? Goldman lifts target", "url": "https://www.xtb.com/int/market-analysis/news-and-research/gold-correction-risk-rising-goldman-lifts-2026-target", "source": "XTB", "publish_date": "2026", "stance": "neutral"},
+        {"title": "Why Is Gold Crashing?", "url": "https://www.financemagnates.com/trending/why-is-gold-crashing-how-low-can-xau-usd-chart-go-and-gold-price-prediction-2026/", "source": "Finance Magnates", "publish_date": "2026", "stance": "bearish"}
+      ]
+    },
+    {
+      "query": "US China trade deal talks April 2026 tariffs negotiation",
+      "timestamp": "2026-04-30T15:21:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "US, China hold trade talks in Paris", "url": "https://www.aljazeera.com/news/2026/3/15/us-china-hold-trade-talks-in-paris-to-clear-path-to-trump-xi-summit", "source": "Al Jazeera", "publish_date": "2026-03-15", "stance": "neutral"},
+        {"title": "Trump-Xi meeting calmed US-China trade tensions", "url": "https://www.hoganlovells.com/en/publications/trumpxi-meeting-calmed-uschina-trade-tensions-with-initial-agreements", "source": "Hogan Lovells", "publish_date": "2026", "stance": "neutral"}
+      ]
+    }
+  ]
+}

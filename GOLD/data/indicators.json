@@ -1,0 +1,33 @@
+{
+  "date": "2026-04-30",
+  "price": 4642.3,
+  "ATH": 5586.2,
+  "ATH_date": "2026-01-22",
+  "from_ATH_pct": -16.9,
+  "RSI_14": 41.8,
+  "ATR_14": 74.0,
+  "ATR_pct": 1.59,
+  "MA20": 4720,
+  "MA50": 4841,
+  "MA60": 4862,
+  "Bollinger": {
+    "upper": 4882,
+    "middle": 4720,
+    "lower": 4558
+  },
+  "MACD_daily": {
+    "DIF": -40.85,
+    "DEA": -29.62,
+    "histogram": -22.47
+  },
+  "MACD_weekly": {
+    "DIF": 175.43,
+    "DEA": 244.65,
+    "histogram": -138.44
+  },
+  "DXY": 98.94,
+  "US10Y": 4.42,
+  "US30Y": 4.98,
+  "Brent": 110,
+  "Fed_rate": "3.50-3.75%"
+}

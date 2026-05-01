@@ -1,0 +1,95 @@
+{
+  "date": "2026-05-01",
+  "analysis_time": "2026-05-01T06:54:00-07:00",
+  "info_coverage": {
+    "from": "2025-01-01",
+    "to": "2026-05-01"
+  },
+  "queries": [
+    {
+      "query": "蔚来NIO 2025 2026 最新业绩 财报 营收 交付量",
+      "timestamp": "2026-05-01T06:54:30-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "首现季度盈利！蔚来2025年营收、交付量创新高", "url": "https://finance.sina.com.cn/roll/2026-03-10/doc-inhqpnum6134458.shtml", "source": "sina.com.cn", "publish_date": "2026-03-10", "stance": "bullish"},
+        {"title": "首次季度盈利！蔚来Q4实现经营利润12.5亿元", "url": "https://www.moomoo.com/hans/news/post/66646344/", "source": "moomoo.com", "publish_date": "2026-03-10", "stance": "bullish"},
+        {"title": "李斌最新闭门会：盈利之后，蔚来要进窄门，走远路", "url": "https://www.21jingji.com/article/20260312/herald/", "source": "21jingji.com", "publish_date": "2026-03-12", "stance": "company_official"},
+        {"title": "蔚来(NIO) 财报 - 富途牛牛", "url": "https://www.futunn.com/stock/NIO-US/financial/earnings", "source": "futunn.com", "publish_date": "2026-03-10", "stance": "neutral"},
+        {"title": "自由现金流转正，蔚来瞄准2026年实现盈利", "url": "https://chejiahao.autohome.com.cn/info/18225687", "source": "autohome.com.cn", "publish_date": "2026-03", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "蔚来NIO 2026年规划 新车型 ONVO 乐道 萤火虫 海外市场",
+      "timestamp": "2026-05-01T06:55:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "携3品牌11款车型亮相北京车展", "url": "https://cj.sina.cn/articles/view/1650111241/625ab30902001gado", "source": "sina.com.cn", "publish_date": "2026-04-22", "stance": "company_official"},
+        {"title": "全面迈入高质增长？蔚来汽车2025年财报深度解析与2026年战略前瞻", "url": "https://www.eet-china.com/mp/a479608.html", "source": "eet-china.com", "publish_date": "2026-03", "stance": "bullish"},
+        {"title": "继续追求盈利，2026年蔚来汽车共有6款车型上市", "url": "https://chejiahao.m.autohome.com.cn/info/24761195", "source": "autohome.com.cn", "publish_date": "2026", "stance": "neutral"},
+        {"title": "蔚来2026年新车战略：三款SUV瞄准不同市场", "url": "https://youjia.baidu.com/view/articleDetail/10211568351574843968", "source": "baidu.com", "publish_date": "2026", "stance": "neutral"},
+        {"title": "都市车界|蔚来汽车计划推出首款混动车型仅面向海外市场销售", "url": "https://m.dzplus.dzng.com/share/general/0/NEWS1901918NOVPYNIWCTPMR", "source": "dzng.com", "publish_date": "2026", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "蔚来NIO股价 2026年 分析师 目标价 估值 看多看空",
+      "timestamp": "2026-05-01T06:56:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "蔚来(NIO)股票预测和分析师评级 - 富途牛牛", "url": "https://www.futunn.com/stock/NIO-US/forecast", "source": "futunn.com", "publish_date": "2026-04-23", "stance": "neutral"},
+        {"title": "Factset最新调查：蔚来汽车NIO-US的目标价调降至5.44元", "url": "https://news.cnyes.com/news/id/5895780", "source": "cnyes.com", "publish_date": "2026", "stance": "bearish"}
+      ]
+    },
+    {
+      "query": "蔚来NIO 风险 挑战 问题 看空 担忧",
+      "timestamp": "2026-05-01T06:57:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "蔚来股东权益为-3.66亿，流动资产比流动负债少近100亿", "url": "https://www.laohu8.com/m/user/3553287329671527/post", "source": "laohu8.com", "publish_date": "2026", "stance": "bearish"}
+      ]
+    },
+    {
+      "query": "中国新能源汽车 2025年总销量 渗透率 2026年预测",
+      "timestamp": "2026-05-01T06:58:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "2025中国车市深度复盘：站在3440万辆的顶峰", "url": "https://nev.ofweek.com/2026-01/ART-71000-8420-30679169.html", "source": "ofweek.com", "publish_date": "2026-01", "stance": "neutral"},
+        {"title": "今年的车市非跌不可丨2026格局与趋势①", "url": "https://i.gasgoo.com/news/70447120.html", "source": "gasgoo.com", "publish_date": "2026", "stance": "bearish"},
+        {"title": "中国新能源汽车：2025年总结与2026年预测", "url": "http://www.evobserver.com/archives/23788", "source": "evobserver.com", "publish_date": "2026", "stance": "neutral"},
+        {"title": "多位专家预测2026年车市持平预计3500万辆", "url": "https://chejiahao.autohome.com.cn/info/23864722", "source": "autohome.com.cn", "publish_date": "2026", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "蔚来 CYVN 阿布扎比 投资 关系 中东",
+      "timestamp": "2026-05-01T06:59:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "中东资本新动作，CYVN及所持蔚来股权并入阿布扎比国有投资平台", "url": "https://finance.sina.com.cn/roll/2026-01-22/doc-inhietyt5686951.shtml", "source": "sina.com.cn", "publish_date": "2026-01-22", "stance": "neutral"},
+        {"title": "蔚来获阿布扎比11亿美元输血", "url": "https://www.stcn.com/article/detail/898686.html", "source": "stcn.com", "publish_date": "2023", "stance": "bullish"},
+        {"title": "蔚来汽车与CYVN控股成立合资企业推动中东北非地区智能电动汽车创新", "url": "https://ae.mofcom.gov.cn/zahz/art/2024/art_2024.html", "source": "mofcom.gov.cn", "publish_date": "2024", "stance": "company_official"},
+        {"title": "蔚来获中东新一轮22亿美元战略投资", "url": "https://www.yicai.com/news/101930004.html", "source": "yicai.com", "publish_date": "2023-12", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "NIO 2026 overseas expansion Europe Middle East strategy",
+      "timestamp": "2026-05-01T06:55:30-07:00",
+      "tool": "brave",
+      "results": [
+        {"title": "Nio revamps Europe operations, shifting further toward asset-light strategy", "url": "https://cnevpost.com/2026/03/05/nio-revamps-europe-operations/", "source": "cnevpost.com", "publish_date": "2026-03-05", "stance": "neutral"},
+        {"title": "NIO Enters Three New Markets with Local Distribution Partners", "url": "https://www.nio.com/news/20250818001", "source": "nio.com", "publish_date": "2025-08-18", "stance": "company_official"},
+        {"title": "Nio Aims to Sell 'Several Thousand' EVs Overseas in 2026", "url": "https://eletric-vehicles.com/nio/nio-aims-to-sell-several-thousand-evs-overseas-in-2026/", "source": "eletric-vehicles.com", "publish_date": "2026-03-11", "stance": "neutral"},
+        {"title": "Nio to launch PHEV model under Firefly brand for Europe", "url": "https://carnewschina.com/2024/11/04/nio-to-launch-phev-model/", "source": "carnewschina.com", "publish_date": "2024-11-04", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "NIO stock price April 2026 current market cap",
+      "timestamp": "2026-05-01T06:56:30-07:00",
+      "tool": "brave",
+      "results": [
+        {"title": "Nio Inc (NIO) Stock Price Today", "url": "https://tradersunion.com/currencies/price/nio/", "source": "tradersunion.com", "publish_date": "2026-04-15", "stance": "neutral"},
+        {"title": "NIO Inc. (NIO) Stock Price - Yahoo Finance", "url": "https://finance.yahoo.com/quote/NIO/", "source": "yahoo.com", "publish_date": "2026-04-30", "stance": "neutral"},
+        {"title": "NIO: NIO Inc - Stock Price, Quote and News - CNBC", "url": "https://www.cnbc.com/quotes/NIO", "source": "cnbc.com", "publish_date": "2026-04-30", "stance": "neutral"},
+        {"title": "NIO Morningstar - 77% premium", "url": "https://www.morningstar.com/stocks/xnys/nio/quote", "source": "morningstar.com", "publish_date": "2026", "stance": "bearish"}
+      ]
+    }
+  ]
+}

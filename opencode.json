@@ -1,0 +1,8 @@
+{
+  "plugin": ["@hueyexe/opencode-ensemble@0.13.1"],
+  "permission": {
+    "external_directory": {
+      "~/.local/share/opencode/worktree/**": "allow"
+    }
+  }
+}

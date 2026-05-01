@@ -1,0 +1,115 @@
+{
+  "date": "2026-04-30",
+  "analysis_time": "2026-04-30T07:29:00-07:00",
+  "info_coverage": {
+    "from": "2026-04-28",
+    "to": "2026-04-30"
+  },
+  "queries": [
+    {
+      "query": "NVIDIA NVDA stock crash April 30 2026 reasons",
+      "timestamp": "2026-04-30T07:30:00-07:00",
+      "tool": "web_search(brave)+web-search-prime+web_fetch+yfinance",
+      "results": [
+        {
+          "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History",
+          "url": "https://finance.yahoo.com/quote/NVDA/",
+          "source": "Yahoo Finance",
+          "publish_date": "2026-04-30",
+          "stance": "neutral"
+        },
+        {
+          "title": "NVDA: NVIDIA Corp - Stock Price, Quote and News",
+          "url": "https://www.cnbc.com/quotes/NVDA",
+          "source": "CNBC",
+          "publish_date": "2026-04-30",
+          "stance": "neutral"
+        },
+        {
+          "title": "NVIDIA Corp (NVDA) Stock Price & News - Google Finance",
+          "url": "https://www.google.com/finance/quote/NVDA:NASDAQ",
+          "source": "Google Finance",
+          "publish_date": "2026-04-30",
+          "stance": "neutral"
+        },
+        {
+          "title": "What Big Tech Earnings Mean for Nvidia and Other AI Chip Stocks",
+          "url": "https://www.barrons.com/articles/nvidia-stock-price-chips-meta-microsoft-9a9a6263",
+          "source": "Barron's",
+          "publish_date": "2026-04-30",
+          "stance": "neutral"
+        },
+        {
+          "title": "Nvidia Stock Investors Just Got Major News From China",
+          "url": "https://www.gurufocus.com/news/8831170/nvidia-stock-investors-just-got-major-news-from-china",
+          "source": "GuruFocus",
+          "publish_date": "2026-04-30",
+          "stance": "bullish"
+        },
+        {
+          "title": "Why Nvidia Stock Is Gaining When Meta and Microsoft Are Falling",
+          "url": "https://www.barrons.com/articles/nvidia-stock-price-chips-meta-microsoft-9a9a6263",
+          "source": "Barron's",
+          "publish_date": "2026-04-30",
+          "stance": "bullish"
+        },
+        {
+          "title": "Meet the Company That's Quintupled Its Share of AI Chip Shipments in 2 Years",
+          "url": "https://www.fool.com/investing/2026/04/30/meet-the-company-thats-quintupled-its-share-of-ai/",
+          "source": "Motley Fool",
+          "publish_date": "2026-04-30",
+          "stance": "neutral"
+        },
+        {
+          "title": "3 AI Stocks You Should Not Buy Until the Iran War Ends",
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/1613340/",
+          "source": "Globe and Mail",
+          "publish_date": "2026-04-30",
+          "stance": "bearish"
+        },
+        {
+          "title": "Meta Q1 Earnings Report 2026",
+          "url": "https://www.cnbc.com/2026/04/29/meta-q1-earnings-report-2026.html",
+          "source": "CNBC",
+          "publish_date": "2026-04-29",
+          "stance": "company_official"
+        },
+        {
+          "title": "Microsoft calls for $190 billion in 2026 capital spending on soaring memory prices",
+          "url": "https://www.cnbc.com/2026/04/29/microsoft-msft-q3-earnings-report-2026.html",
+          "source": "CNBC",
+          "publish_date": "2026-04-29",
+          "stance": "company_official"
+        },
+        {
+          "title": "S&P 500 is little changed as oil prices decline — Live updates",
+          "url": "https://www.cnbc.com/2026/04/29/stock-market-today-live-updates.html",
+          "source": "CNBC",
+          "publish_date": "2026-04-30",
+          "stance": "neutral"
+        },
+        {
+          "title": "Nvidia Stock Drops on Report of Paused $100 Billion OpenAI Deal",
+          "url": "https://finance.yahoo.com/news/nvidia-stock-drops-report-paused-192245724.html",
+          "source": "GuruFocus via Yahoo Finance",
+          "publish_date": "2026-04-29",
+          "stance": "bearish"
+        },
+        {
+          "title": "Nvidia Stock Drops. Why Chip Stocks Keep Getting Hit",
+          "url": "https://finance.yahoo.com/m/6951deae-e2c2-391d-b5bf-5b75b3d985ab/nvidia-stock-drops.-why-chip.html",
+          "source": "Barron's via Yahoo Finance",
+          "publish_date": "2026-04-30",
+          "stance": "bearish"
+        },
+        {
+          "title": "OpenAI Misses Revenue Targets—Bringing Shares Of These Investors Down",
+          "url": "https://www.forbes.com/sites/tylerroush/2026/04/28/openai-investors-nvidia-oracle-more-fall-after-ai-giant-reportedly-misses-revenue-target/",
+          "source": "Forbes",
+          "publish_date": "2026-04-28",
+          "stance": "bearish"
+        }
+      ]
+    }
+  ]
+}

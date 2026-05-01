@@ -1,0 +1,72 @@
+{
+  "date": "2026-04-29-v2",
+  "analysis_time": "2026-04-29T20:28:00-07:00",
+  "info_coverage": {
+    "from": "2026-04-29",
+    "to": "2026-04-30"
+  },
+  "queries": [
+    {
+      "query": "智谱 Coding Plan 涨价 2026年 价格变化",
+      "timestamp": "2026-04-29T21:12:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "智谱再涨价10%并发布GLM-5.1", "url": "https://wallstreetcn.com/articles/3769464", "source": "wallstreetcn.com", "publish_date": "2026-04-09", "stance": "bullish"},
+        {"title": "2026年AI算力全面涨价", "url": "https://blog.csdn.net/web3times/article/details/160413574", "source": "csdn.net", "publish_date": "2026-04", "stance": "neutral"},
+        {"title": "智谱迁移Coding Plan不限量老套餐向老用户补偿2个月", "url": "https://www.landiannews.com/archives/112789.html", "source": "landiannews.com", "publish_date": "2026-04-30", "stance": "neutral"},
+        {"title": "全球AI服务价格持续上涨智谱GLM-5.1价格直逼Claude", "url": "https://www.huxiu.com/article/4850149.html", "source": "huxiu.com", "publish_date": "2026-04", "stance": "bullish"},
+        {"title": "智谱冲破2000亿的秘密", "url": "https://www.ichaoqi.com/zhuanlan/2026/0225/80708.html", "source": "ichaoqi.com", "publish_date": "2026-02-25", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "Anthropic valuation $1 trillion revenue 2026",
+      "timestamp": "2026-04-29T21:35:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Anthropic overtakes OpenAI with $1 trillion valuation", "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-just-overtook-openai-1-155312239.html", "source": "yahoo.com", "publish_date": "2026-04-23", "stance": "bullish"},
+        {"title": "With jaw-dropping $1 trillion valuation, Anthropic overtakes OpenAI", "url": "https://nypost.com/2026/04/23/business/", "source": "nypost.com", "publish_date": "2026-04-23", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "DeepSeek V4 API pricing cache hit 昇腾950 华为",
+      "timestamp": "2026-04-29T21:40:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "DeepSeek不需要永远强它只需证明这条路走得通", "url": "https://www.huxiu.com/article/4854229.html", "source": "huxiu.com", "publish_date": "2026-04", "stance": "neutral"},
+        {"title": "DeepSeek V4引爆需求华为升腾950芯片遭疯抢", "url": "https://www.dw.com/zh/deepseek-v4-", "source": "dw.com", "publish_date": "2026-04", "stance": "neutral"},
+        {"title": "创大模型价格新低DeepSeek API输入缓存降至首发价十分之一", "url": "https://www.stcn.com/article/detail/3821826.html", "source": "stcn.com", "publish_date": "2026-04-26", "stance": "bullish"},
+        {"title": "DeepSeek V4 Pricing & API Migration 2026", "url": "https://www.verdent.ai/guides/deepseek-v4-pricing-api-migration-2026", "source": "verdent.ai", "publish_date": "2026-04-28", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "中国日均token 140万亿 国家数据局 刘烈宏 MiniMax 3000亿",
+      "timestamp": "2026-04-29T21:45:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "3000亿的智谱和MiniMax就靠两个公式", "url": "https://m.thepaper.cn/newsDetail_forward_32869936", "source": "thepaper.cn", "publish_date": "2026-04", "stance": "neutral"},
+        {"title": "万亿Token喂出了千亿新贵", "url": "https://m.36kr.com/p/3730583467688197", "source": "36kr.com", "publish_date": "2026-04", "stance": "neutral"},
+        {"title": "日均Token调用量达140万亿", "url": "http://www.news.cn/tech/20260326/8026bd54df3f489a8c79d4438cac96b3/c.html", "source": "news.cn", "publish_date": "2026-03-26", "stance": "regulatory"}
+      ]
+    },
+    {
+      "query": "国内AI编程套餐 Coding Plan 横评 2026年4月 智谱 阿里 字节 腾讯",
+      "timestamp": "2026-04-29T21:48:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "2026国内AI编程套餐全量横评：选型指南与避坑手册", "url": "https://juejin.cn/post/7615892857225035830", "source": "juejin.cn", "publish_date": "2026-04", "stance": "neutral"},
+        {"title": "腾讯混元Hy3 preview 2026年4月23日发布", "url": "zhuanlan.zhihu.com/p/670574382", "source": "zhihu.com", "publish_date": "2026-04-23", "stance": "bullish"},
+        {"title": "Qwen 3.6发布 benchmark", "url": "https://zhuanlan.zhihu.com/p/1888535008785958517", "source": "zhihu.com", "publish_date": "2026-02-06", "stance": "neutral"},
+        {"title": "字节豆包股首次回购", "url": "https://www.ithome.com/0/939/965.htm", "source": "ithome.com", "publish_date": "2026-04", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "OpenClaw GitHub stars 350K 月访问 用户数 2026",
+      "timestamp": "2026-04-29T21:20:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "OpenClaw AI Platform Statistics", "url": "https://www.getpanto.ai/blog/openclaw-ai-platform-statistics", "source": "getpanto.ai", "publish_date": "2026-04", "stance": "neutral"},
+        {"title": "OpenClaw使用指南", "url": "https://zhuanlan.zhihu.com/p/670574382", "source": "zhihu.com", "publish_date": "2026-04", "stance": "neutral"}
+      ]
+    }
+  ]
+}

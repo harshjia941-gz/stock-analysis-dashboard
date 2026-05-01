@@ -1,0 +1,132 @@
+{
+  "date": "2026-04-30",
+  "analysis_time": "2026-04-30T05:46:00-07:00",
+  "info_coverage": {
+    "from": "2026-03-01",
+    "to": "2026-04-30"
+  },
+  "queries": [
+    {
+      "query": "Google Alphabet Q1 2026 earnings results revenue profit",
+      "timestamp": "2026-04-30T05:47:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Alphabet Q1 2026 earnings: Google Cloud revenue up 63%", "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-q1-2026-earnings-google-202101883.html", "source": "Yahoo Finance", "publish_date": "2026-04-29", "stance": "neutral"},
+        {"title": "Google Profit Jumps 81% as Cloud Business Booms", "url": "https://www.wsj.com/tech/alphabet-earnings-q1-2026-googl-stock-283553bc", "source": "WSJ", "publish_date": "2026-04-29", "stance": "bullish"},
+        {"title": "Alphabet reports Q1 2026 revenue of $109.9 billion", "url": "https://9to5google.com/2026/04/29/alphabet-q1-2026-earnings/", "source": "9to5Google", "publish_date": "2026-04-29", "stance": "neutral"},
+        {"title": "Alphabet (GOOG) Q1 Earnings and Revenues Beat Estimates", "url": "https://www.zacks.com/stock/news/2911221/alphabet-inc-goog-q1-earnings-and-revenues-beat-estimates", "source": "Zacks", "publish_date": "2026-04-29", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "Google Alphabet AI strategy cloud growth Gemini 2026",
+      "timestamp": "2026-04-30T05:48:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Google Cloud surpasses $20B, but says growth was capacity constrained", "url": "https://techcrunch.com/2026/04/29/google-cloud-surpasses-20b-but-says-growth-was-capacity-constrained/", "source": "TechCrunch", "publish_date": "2026-04-29", "stance": "neutral"},
+        {"title": "Google puts AI agents at heart of its enterprise money-making push", "url": "https://www.reuters.com/business/google-puts-ai-agents-heart-its-enterprise-money-making-push-2026-04-22/", "source": "Reuters", "publish_date": "2026-04-22", "stance": "neutral"},
+        {"title": "Cloud Next '26: Momentum and innovation at Google scale", "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai/", "source": "Google Blog", "publish_date": "2026-04-09", "stance": "company_official"}
+      ]
+    },
+    {
+      "query": "Google antitrust DOJ ruling 2026 search monopoly remedy",
+      "timestamp": "2026-04-30T05:49:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Google's 90% Search Monopoly Faces DOJ Breakup [2026]", "url": "https://tech-insider.org/google-antitrust-appeal-doj-search-monopoly-2026/", "source": "Tech Insider", "publish_date": "2026-02", "stance": "neutral"},
+        {"title": "Department of Justice Wins Significant Remedies Against Google", "url": "https://www.justice.gov/opa/pr/department-justice-wins-significant-remedies-against-google", "source": "DOJ", "publish_date": "2025-09", "stance": "regulatory"},
+        {"title": "Google files to appeal search monopoly case", "url": "https://www.cnbc.com/2026/01/16/google-files-to-appeal-search-monopoly-case.html", "source": "CNBC", "publish_date": "2026-01-16", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "Google GOOGL stock analyst price target 2026 May",
+      "timestamp": "2026-04-30T05:50:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Alphabet (GOOGL) Stock Forecast and Price Target 2026", "url": "https://www.marketbeat.com/stocks/NASDAQ/GOOGL/forecast/", "source": "MarketBeat", "publish_date": "2026-04", "stance": "bullish"},
+        {"title": "Can Google Stock Hit $400 in 2026?", "url": "https://finance.yahoo.com/news/google-stock-hit-400-2026-203434430.html", "source": "Yahoo Finance", "publish_date": "2026", "stance": "bullish"},
+        {"title": "Alphabet (GOOGL) Stock Forecast & Analyst Price Targets", "url": "https://stockanalysis.com/stocks/googl/forecast/", "source": "Stock Analysis", "publish_date": "2026-04", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "Google search market share 2026 competition OpenAI Perplexity AI search",
+      "timestamp": "2026-04-30T05:51:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "AI Search Engine Statistics 2026: Market Share Data", "url": "https://www.digitalapplied.com/blog/ai-search-engine-statistics-2026-market-share", "source": "Digital Applied", "publish_date": "2026", "stance": "neutral"},
+        {"title": "Exclusive new data shows Google is winning the AI search wars", "url": "https://finance.yahoo.com/news/exclusive-data-shows-google-winning-090000985.html", "source": "Yahoo Finance", "publish_date": "2026-04", "stance": "bullish"},
+        {"title": "Search Engine Market Share Worldwide", "url": "https://gs.statcounter.com/search-engine-market-share", "source": "StatCounter", "publish_date": "2026-03", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "Google Alphabet capital expenditure 2026 AI infrastructure investment TPU",
+      "timestamp": "2026-04-30T05:52:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Alphabet resets the bar for AI infrastructure spending", "url": "https://www.cnbc.com/2026/02/04/alphabet-resets-the-bar-for-ai-infrastructure-spending.html", "source": "CNBC", "publish_date": "2026-02-04", "stance": "neutral"},
+        {"title": "Alphabet plans record $185 billion AI spending", "url": "https://fortune.com/2026/02/04/alphabet-google-ai-spending-supply-constraints/", "source": "Fortune", "publish_date": "2026-02-04", "stance": "cautious"}
+      ]
+    },
+    {
+      "query": "Alphabet Q1 2026 segment revenue YouTube advertising Waymo",
+      "timestamp": "2026-04-30T05:53:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Alphabet (GOOGL) Q1 2026 earnings", "url": "https://www.cnbc.com/2026/04/29/alphabet-googl-q1-2026-earnings.html", "source": "CNBC", "publish_date": "2026-04-29", "stance": "neutral"},
+        {"title": "SEC Filing", "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000043/googexhibit991q12026.htm", "source": "SEC.gov", "publish_date": "2026-04-29", "stance": "company_official"}
+      ]
+    },
+    {
+      "query": "Google Waymo 2026 progress autonomous driving robotaxi",
+      "timestamp": "2026-04-30T05:54:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Waymo's skyrocketing ridership in one chart", "url": "https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/", "source": "TechCrunch", "publish_date": "2026-03-27", "stance": "bullish"},
+        {"title": "Waymo Co-CEO Outlines Path to 1 Million Weekly Trips", "url": "https://www.claimsjournal.com/news/national/2026/02/12/335668.htm", "source": "Claims Journal", "publish_date": "2026-02-12", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "Google Alphabet stock risks bear case concerns valuation 2026",
+      "timestamp": "2026-04-30T05:55:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "The Hidden Dangers Facing Alphabet Stock", "url": "https://www.trefis.com/stock/googl/articles2/595619/the-hidden-dangers-facing-alphabet-stock/2026-04-02", "source": "Trefis", "publish_date": "2026-04-02", "stance": "bearish"},
+        {"title": "Why Google Stock Faces A Near-Term Pullback", "url": "https://www.forbes.com/sites/greatspeculations/2026/02/03/why-google-stock-faces-a-near-term-pullback/", "source": "Forbes", "publish_date": "2026-02-03", "stance": "bearish"}
+      ]
+    },
+    {
+      "query": "Google Gemini vs ChatGPT market share AI model competition 2026",
+      "timestamp": "2026-04-30T05:56:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Google Gemini vs ChatGPT Market Share 2026", "url": "https://almcorp.com/blog/google-gemini-vs-chatgpt-market-share-2026/", "source": "ALM Corp", "publish_date": "2026", "stance": "neutral"},
+        {"title": "ChatGPT's market share is slipping as Google and rivals close the gap", "url": "https://finance.yahoo.com/news/chatgpt-market-share-slipping-google-155419736.html", "source": "Yahoo Finance", "publish_date": "2026", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "Google Alphabet macro impact tariff trade war 2026 economy advertising",
+      "timestamp": "2026-04-30T05:57:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Even Google Could Feel the Sting of a Trade War", "url": "https://www.barrons.com/articles/google-stock-trade-war-a0a0f8c2", "source": "Barron's", "publish_date": "2026", "stance": "cautious"},
+        {"title": "Alphabet, Amazon & Meta control over half global ad market", "url": "https://www.thedrum.com/news/alphabet-amazon-meta-control-over-half-global-ad-market-and-they-re-taking-more", "source": "The Drum", "publish_date": "2026", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "Google Alphabet SpaceX stake investment portfolio 2026",
+      "timestamp": "2026-04-30T05:58:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Alphabet SpaceX Bet Could Be Worth $100 Billion", "url": "https://www.tikr.com/blog/alphabet-spacex-bet-could-be-worth-100-billion-heres-what-that-means-for-googl-in-2026", "source": "TIKR", "publish_date": "2026-04", "stance": "bullish"},
+        {"title": "Google's stake in SpaceX could be worth more than $100 billion", "url": "https://www.marketwatch.com/story/googles-stake-in-spacex-could-be-worth-more-than-most-companies-on-the-planet-9ef1a6bb", "source": "MarketWatch", "publish_date": "2026", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "GOOGL current stock price April 30 2026",
+      "timestamp": "2026-04-30T05:59:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Alphabet Inc. (GOOGL) - Yahoo Finance", "url": "https://finance.yahoo.com/quote/GOOGL/history/", "source": "Yahoo Finance", "publish_date": "2026-04-29", "stance": "neutral"}
+      ]
+    }
+  ]
+}

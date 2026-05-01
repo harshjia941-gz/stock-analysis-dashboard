@@ -1,0 +1,117 @@
+{
+  "date": "2026-04-30",
+  "analysis_time": "2026-04-30T12:46:00-07:00",
+  "info_coverage": {
+    "from": "2024-05",
+    "to": "2026-04-30"
+  },
+  "queries": [
+    {
+      "query": "Oklo OKLO 2026 latest news earnings SMR nuclear",
+      "timestamp": "2026-04-30T12:47:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Oklo and other nuclear stocks skyrocketed", "url": "https://finance.yahoo.com/news/heres-why-oklo-and-other-nuclear-power-stocks-skyrocketed-this-week-151034881.html", "source": "Yahoo Finance", "publish_date": "2026-04", "stance": "bullish"},
+        {"title": "Oklo or Nuscale Power: HSBC Picks the Top Nuclear Stock", "url": "https://www.tipranks.com/news/article/oklo-or-nuscale-power-hsbc-picks-the-top-nuclear-stock-to-buy", "source": "TipRanks", "publish_date": "2026", "stance": "bullish"},
+        {"title": "Oklo Rockets In Big News Week", "url": "https://www.investors.com/news/oklo-stock-soars-in-big-news-week-for-nuclear-energy-stocks/", "source": "IBD", "publish_date": "2026-04", "stance": "bullish"},
+        {"title": "OKLO Vs SMR: Nuclear Is The New AI Trade", "url": "https://stocktwits.com/news-articles/markets/equity/oklo-vs-smr-nuclear-is-the-new-ai-trade-but-which-of-these-stocks-has-the-edge/", "source": "Stocktwits", "publish_date": "2026", "stance": "neutral"},
+        {"title": "Oklo Stock Boost in 2026", "url": "https://intellectia.ai/blog/oklo-stock-boost-2026-comprehensive-analysis", "source": "Intellectia", "publish_date": "2026", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "Oklo Q1 2026 earnings results revenue guidance",
+      "timestamp": "2026-04-30T12:48:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Oklo Announces Date for Q1 2026 Financial Results", "url": "https://oklo.com/newsroom/news-details/2026/Oklo-Announces-Date-for-First-Quarter-2026-Financial-Results-and-Business-Update-Call/default.aspx", "source": "Oklo Official", "publish_date": "2026-04-28", "stance": "company_official"},
+        {"title": "Oklo Earnings Report", "url": "https://stockinvest.us/earnings-report/OKLO", "source": "StockInvest", "publish_date": "2026", "stance": "neutral"},
+        {"title": "Oklo Inc Earnings", "url": "https://www.investing.com/equities/altc-acquisition-earnings", "source": "Investing.com", "publish_date": "2026", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "Oklo Sam Altman nuclear SMR Aurora powerhouse technology competitive advantage",
+      "timestamp": "2026-04-30T12:48:30-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Oklo signs power agreement with Switch (12GW)", "url": "https://finance.yahoo.com/news/sam-altman-backed-oklo-signs-131355480.html", "source": "Yahoo Finance", "publish_date": "2025", "stance": "bullish"},
+        {"title": "Sam Altman's Nuclear Startup Oklo Signs Huge Power Deal", "url": "https://www.newsweek.com/sam-altman-oklo-nuclear-energy-switch-powerhouse-2003168", "source": "Newsweek", "publish_date": "2025", "stance": "bullish"},
+        {"title": "Oklo Breaks Ground on First Aurora Powerhouse", "url": "https://www.reddit.com/r/stocks/comments/1no03ff/", "source": "Reddit", "publish_date": "2025-09", "stance": "bullish"},
+        {"title": "Oklo signs agreement with DOE for radioisotope pilot plant", "url": "https://www.nucnet.org/news/oklo-signs-agreement-with-us-doe-for-radioisotope-pilot-plant-1-5-2026", "source": "NucNet", "publish_date": "2026-05", "stance": "company_official"},
+        {"title": "Oklo to Start Building First SMRs in 2027", "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Oklo-to-Start-Building-First-Small-Modular-Reactors-in-2027.html", "source": "Oil Price/Reuters", "publish_date": "2024-07", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "Oklo OKLO stock price April 2026 market cap analyst target",
+      "timestamp": "2026-04-30T12:50:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Oklo (OKLO) Stock Forecast - MarketBeat", "url": "https://www.marketbeat.com/stocks/NYSE/OKLO/forecast/", "source": "MarketBeat", "publish_date": "2026", "stance": "neutral"},
+        {"title": "Goldman Sachs Lowers Price Target to $65", "url": "https://finance.yahoo.com/sectors/energy/articles/goldman-sachs-lowers-price-target-193308222.html", "source": "Yahoo/Goldman", "publish_date": "2026", "stance": "bearish"},
+        {"title": "Oklo Analyst Ratings - Benzinga", "url": "https://www.benzinga.com/quote/OKLO/analyst-ratings", "source": "Benzinga", "publish_date": "2026-04-27", "stance": "neutral"},
+        {"title": "OKLO Stock Quote - CNN", "url": "https://www.cnn.com/markets/stocks/OKLO", "source": "CNN", "publish_date": "2026-04", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "Oklo OKLO bear case overvalued pre-revenue risk NRC regulatory concern",
+      "timestamp": "2026-04-30T12:51:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Oklo Stock Overvalued by 744%", "url": "https://www.ainvest.com/news/oklo-stock-overvalued-744-insiders-sell-51m-cash-burn-2604/", "source": "ainvest.com", "publish_date": "2026-04", "stance": "bearish"},
+        {"title": "Oklo: Unresolved Capital, Licensing, And Fuel Risks", "url": "https://seekingalpha.com/article/4829457-oklo-unresolved-capital-licensing-fuel-risks-potentially-signal-meltdown", "source": "Seeking Alpha", "publish_date": "2025", "stance": "bearish"},
+        {"title": "OKLO: Overvalued AI Energy Savior or a $19B Gamble?", "url": "https://www.youtube.com/watch?v=TXbi-iHb-qs", "source": "YouTube", "publish_date": "2026", "stance": "bearish"},
+        {"title": "Oklo's AI tailwind fades", "url": "https://www.thestreet.com/investing/stocks/oklos-ai-tailwind-fades-as-fuel-and-financing-risks-grow", "source": "TheStreet", "publish_date": "2026", "stance": "bearish"}
+      ]
+    },
+    {
+      "query": "Oklo OKLO stock short seller report criticism uranium HALEU fuel supply risk",
+      "timestamp": "2026-04-30T12:52:30-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Kerrisdale Capital OKLO Short Report", "url": "https://www.kerrisdalecap.com/wp-content/uploads/2024/11/OKLO-Kerrisdale.pdf", "source": "Kerrisdale Capital", "publish_date": "2024-11", "stance": "bearish"},
+        {"title": "Centrus And Oklo Talks Put Piketon HALEU Plans Under Valuation", "url": "https://finance.yahoo.com/sectors/energy/articles/centrus-oklo-talks-put-piketon-080309766.html", "source": "Yahoo Finance", "publish_date": "2026", "stance": "neutral"},
+        {"title": "Oklo's Other Enrichment Cycle - Robert Bryce", "url": "https://robertbryce.substack.com/p/oklos-other-enrichment-cycle", "source": "Robert Bryce Substack", "publish_date": "2026-04", "stance": "bearish"}
+      ]
+    },
+    {
+      "query": "Oklo Meta deal partnership DOE nuclear fuel recycling newcleo 2026",
+      "timestamp": "2026-04-30T12:53:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Oklo, Meta Announce 1.2 GW Agreement", "url": "https://oklo.com/newsroom/news-details/2026/Oklo-Meta-Announce-Agreement-in-Support-of-1-2-GW-Nuclear-Energy-Development-in-Southern-Ohio/default.aspx", "source": "Oklo Official", "publish_date": "2026-01", "stance": "company_official"},
+        {"title": "Oklo, Centrus Planned Joint Venture", "url": "https://www.centrusenergy.com/news/oklo-centrus-announce-planned-joint-venture-to-advance-nuclear-fuel-services-in-ohio/", "source": "Centrus Energy", "publish_date": "2026", "stance": "company_official"},
+        {"title": "Meta strikes deals with Vistra, Oklo, TerraPower", "url": "https://www.ans.org/news/article-7666/meta-strikes-deals-with-vistra-oklo-terrapower/", "source": "ANS", "publish_date": "2026-01", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "Oklo OKLO board management changes April 2026 new director",
+      "timestamp": "2026-04-30T12:54:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Oklo makes board, management changes", "url": "https://www.exchangemonitor.com/oklo-makes-board-management-changes/", "source": "Exchange Monitor", "publish_date": "2026-04-14", "stance": "company_official"},
+        {"title": "Oklo Expands Board With New Independent Directors", "url": "https://www.theglobeandmail.com/investing/markets/stocks/OKLO/pressreleases/1330220/", "source": "Globe and Mail", "publish_date": "2026-04", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "SMR small modular reactor market size 2030 2040 forecast nuclear energy AI data center",
+      "timestamp": "2026-04-30T12:55:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "SMR Research Report 2025-2030", "url": "https://finance.yahoo.com/news/small-modular-reactor-smr-research-115100166.html", "source": "Yahoo/Market Research", "publish_date": "2025", "stance": "bullish"},
+        {"title": "SMR Market Size 2026-2034 - Fortune Business Insights", "url": "https://www.fortunebusinessinsights.com/industry-reports/small-modular-nuclear-reactor-market-101578", "source": "Fortune BI", "publish_date": "2026", "stance": "neutral"},
+        {"title": "IEA report focuses on SMRs", "url": "https://www.ans.org/news/2025-02-18/article-6768/iea-report-focuses-on-smrs-and-investment/", "source": "ANS/IEA", "publish_date": "2025-02", "stance": "neutral"},
+        {"title": "SMR Market Size to Hit $17.37Bn By 2035", "url": "https://www.precedenceresearch.com/small-modular-reactor-market", "source": "Precedence Research", "publish_date": "2025", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "Oklo insider selling 2026 CEO CFO stock sales SEC filing",
+      "timestamp": "2026-04-30T12:56:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Oklo CEO sells 200000 shares", "url": "https://www.stocktitan.net/sec-filings/OKLO/form-4-oklo-inc-insider-trading-activity-f1b5a808f177.html", "source": "Stock Titan/SEC", "publish_date": "2026", "stance": "neutral"},
+        {"title": "Oklo Insiders Sold Shares Worth Over $21M", "url": "https://www.tradingview.com/news/tradingview:007030b940ea9:0-oklo-insiders-sold-shares-worth-over-21m/", "source": "TradingView", "publish_date": "2026", "stance": "bearish"},
+        {"title": "Oklo CEO DeWitte sells $4.3M", "url": "https://www.investing.com/news/insider-trading-news/oklo-inc-ceo-dewitte-sells-43m-in-shares-93CH-4564244", "source": "Investing.com", "publish_date": "2026-03-13", "stance": "neutral"},
+        {"title": "Lobbying: $250K OKLO lobbying disclosed", "url": "https://www.quiverquant.com/news/Lobbying+Update%253A+%2524250%252C000+of+OKLO+INC.+lobbying+was+just+disclosed", "source": "Quiver Quantitative", "publish_date": "2026", "stance": "neutral"}
+      ]
+    }
+  ]
+}

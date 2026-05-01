@@ -1,0 +1,17 @@
+{
+  "date": "2026-04-29",
+  "price": 94.75,
+  "MACD": {
+    "DIF": 9.520926885822107,
+    "DEA": 6.899610263704806,
+    "HIST": 5.242633244234602
+  },
+  "RSI_14": 87.3,
+  "volume_latest": 226686173,
+  "volume_avg_20": 135377773,
+  "MA5": 82.72,
+  "MA20": 66.34,
+  "MA60": 52.64,
+  "ATR_14": 5.02,
+  "notes": "Post Q1 2026 earnings gap-up. RSI extremely overbought."
+}

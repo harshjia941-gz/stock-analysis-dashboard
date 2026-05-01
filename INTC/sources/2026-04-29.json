@@ -1,0 +1,241 @@
+{
+  "date": "2026-04-29",
+  "analysis_time": "2026-04-29T15:09:00-07:00",
+  "info_coverage": {
+    "from": "2025-08",
+    "to": "2026-04-29"
+  },
+  "queries": [
+    {
+      "query": "Intel INTC Q1 2026 earnings results revenue",
+      "timestamp": "2026-04-29T15:09:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "Intel Reports First-Quarter 2026 Financial Results",
+          "url": "https://www.intc.com/news-events/press-releases/detail/1767/intel-reports-first-quarter-2026-financial-results",
+          "source": "intc.com",
+          "publish_date": "2026-04-23",
+          "stance": "company_official"
+        },
+        {
+          "title": "Intel (INTC) Q1 2026 earnings report - CNBC",
+          "url": "https://www.cnbc.com/2026/04/23/intel-intc-q1-2026-earnings-report.html",
+          "source": "cnbc.com",
+          "publish_date": "2026-04-23",
+          "stance": "bullish"
+        },
+        {
+          "title": "Intel Q1 2026 earnings beat on data center, AI demand - Quartz",
+          "url": "https://qz.com/intel-q1-2026-earnings-data-center-ai-revenue-042326",
+          "source": "qz.com",
+          "publish_date": "2026-04-23",
+          "stance": "bullish"
+        },
+        {
+          "title": "Intel surges 26% after quarterly results, surpassing dot-com era high",
+          "url": "https://www.investing.com/news/earnings/intel-q1-earnings-beat-wall-street-estimates-as-ai-and-data-center-business-booms-4633857",
+          "source": "investing.com",
+          "publish_date": "2026-04-24",
+          "stance": "bullish"
+        },
+        {
+          "title": "Intel crushes Q1 earnings expectations, forecasts strong Q2 revenue",
+          "url": "https://sherwood.news/markets/intel-q1-earnings-2026-results/",
+          "source": "sherwood.news",
+          "publish_date": "2026-04-23",
+          "stance": "bullish"
+        }
+      ]
+    },
+    {
+      "query": "Intel INTC company strategy turnaround plan 2026 foundry IDC",
+      "timestamp": "2026-04-29T15:10:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "Intel Foundry Improves Yields Across Intel 4, Intel 3, and 18A Nodes",
+          "url": "https://www.techpowerup.com/348497/intel-foundry-improves-yields-across-intel-4-intel-3-and-18a-nodes",
+          "source": "techpowerup.com",
+          "publish_date": "2026-04",
+          "stance": "bullish"
+        },
+        {
+          "title": "Intel's 2026 Resurgence Through 18A and the AI PC Era",
+          "url": "https://markets.financialcontent.com/stocks/article/finterra-2026-4-9-the-great-pivot-intels-2026-resurgence-through-18a-and-the-ai-pc-era",
+          "source": "financialcontent.com",
+          "publish_date": "2026-04-09",
+          "stance": "bullish"
+        },
+        {
+          "title": "CES 2026: Intel Core Ultra Series 3 Debut as First Built on Intel 18A",
+          "url": "https://newsroom.intel.com/client-computing/ces-2026-intel-core-ultra-series-3-debut-first-built-on-intel-18a",
+          "source": "intel.com",
+          "publish_date": "2026-01",
+          "stance": "company_official"
+        },
+        {
+          "title": "Intel CEO embraces its 18A node for external customers",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-ceo-recognizes-its-18a-node-for-external-customers-as-18a-p-gets-inbound-interest-company-cites-increasing-yields",
+          "source": "tomshardware.com",
+          "publish_date": "2026-04",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "query": "Intel CEO Pat Gelsinger resignation new CEO 2025 2026",
+      "timestamp": "2026-04-29T15:11:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "13 Major Intel Executive Hires, Exits And Other Moves Under Lip-Bu Tan",
+          "url": "https://www.crn.com/news/components-peripherals/2025/13-big-intel-executive-hires-exits-and-other-moves-under-lip-bu-tan",
+          "source": "crn.com",
+          "publish_date": "2025",
+          "stance": "neutral"
+        },
+        {
+          "title": "New Intel CEO Lip-Bu Tan will pick up where Pat Gelsinger left off",
+          "url": "https://arstechnica.com/gadgets/2025/03/new-intel-ceo-lip-bu-tan-will-pick-up-where-pat-gelsinger-left-off/",
+          "source": "arstechnica.com",
+          "publish_date": "2025-03",
+          "stance": "neutral"
+        },
+        {
+          "title": "Intel announces three board members will retire following CEO shakeup",
+          "url": "https://www.cnbc.com/2025/03/28/intel-announces-three-board-members-will-retire-following-ceo-shakeup.html",
+          "source": "cnbc.com",
+          "publish_date": "2025-03-28",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "query": "Intel data center AI revenue growth 2026 market share",
+      "timestamp": "2026-04-29T15:12:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "Intel forecasts second-quarter revenue above estimates - Reuters",
+          "url": "https://www.reuters.com/legal/transactional/intel-forecasts-second-quarter-revenue-above-estimates-2026-04-23/",
+          "source": "reuters.com",
+          "publish_date": "2026-04-23",
+          "stance": "neutral"
+        },
+        {
+          "title": "Intel Shares Jump 20% as AI Agents Drive Big Growth - WSJ",
+          "url": "https://www.wsj.com/business/earnings/intel-sales-rise-7-as-ai-agents-drive-growth-0b2b71f7",
+          "source": "wsj.com",
+          "publish_date": "2026-04-24",
+          "stance": "bullish"
+        },
+        {
+          "title": "Intel's Revenues Soar, Aided by A.I. Boom - NYT",
+          "url": "https://www.nytimes.com/2026/04/23/technology/intel-ai-earnings.html",
+          "source": "nytimes.com",
+          "publish_date": "2026-04-23",
+          "stance": "bullish"
+        }
+      ]
+    },
+    {
+      "query": "Intel Terafab Elon Musk SpaceX Tesla partnership 14A 2026",
+      "timestamp": "2026-04-29T15:13:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "Intel lands Tesla as first major customer for 14A chip technology",
+          "url": "https://www.reuters.com/business/autos-transportation/tesla-ceo-musk-says-company-plans-use-intels-14a-process-terafab-2026-04-22/",
+          "source": "reuters.com",
+          "publish_date": "2026-04-22",
+          "stance": "bullish"
+        },
+        {
+          "title": "Elon Musk says Tesla will use Intel 14A technology at its $20bn Terafab project",
+          "url": "https://www.datacenterdynamics.com/en/news/elon-musk-says-tesla-will-use-intel-14a-technology-at-its-20bn-terafab-project-in-austin/",
+          "source": "datacenterdynamics.com",
+          "publish_date": "2026-04-22",
+          "stance": "bullish"
+        },
+        {
+          "title": "Elon Musk says his TeraFab facilities will use Intel's 14A process",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-terafab-will-use-intels-14a-process-technology-to-make-ai-chips",
+          "source": "tomshardware.com",
+          "publish_date": "2026-04",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "query": "Intel INTC US government investment CHIPS Act national security stake",
+      "timestamp": "2026-04-29T15:14:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "Intel and Trump Administration Reach Historic Agreement",
+          "url": "https://newsroom.intel.com/corporate/intel-and-trump-administration-reach-historic-agreement",
+          "source": "intel.com",
+          "publish_date": "2025-08",
+          "stance": "company_official"
+        },
+        {
+          "title": "Trump administration weighs 10% stake in Intel via CHIPS Act grants",
+          "url": "https://www.cnbc.com/2025/08/19/trump-administration-weighs-10percent-stake-in-intel-via-chip-act-grants.html",
+          "source": "cnbc.com",
+          "publish_date": "2025-08-19",
+          "stance": "neutral"
+        },
+        {
+          "title": "US Government Stake in Intel Has Jumped 300% to $36 Billion",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-government-stake-intel-jumped-203343639.html",
+          "source": "yahoo.com",
+          "publish_date": "2026-04",
+          "stance": "neutral"
+        },
+        {
+          "title": "US government announces 10% stake in chipmaker Intel - BBC",
+          "url": "https://www.bbc.com/news/articles/cvg3zpdl3xdo",
+          "source": "bbc.com",
+          "publish_date": "2025-08",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "query": "Intel INTC risks bear case foundry losses competition AMD NVIDIA 2026",
+      "timestamp": "2026-04-29T15:15:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "Intel's Comeback Is No Longer A Theory - Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4895007-intels-comeback-is-no-longer-a-theory",
+          "source": "seekingalpha.com",
+          "publish_date": "2026-04",
+          "stance": "bullish"
+        },
+        {
+          "title": "Intel (INTC) Q1 2026 Losses Keep Bears Focused On Profitability",
+          "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-intc/intel/news/intel-intc-q1-2026-losses-keep-bears-focused-on-profitabilit",
+          "source": "simplywall.st",
+          "publish_date": "2026-04",
+          "stance": "bearish"
+        },
+        {
+          "title": "An Intel Skeptic on Reasons to Doubt the Stock's Huge Rally - Barron's",
+          "url": "https://www.barrons.com/articles/intel-stock-bear-case-a3e3def0",
+          "source": "barrons.com",
+          "publish_date": "2026-04",
+          "stance": "bearish"
+        },
+        {
+          "title": "Prediction: Intel Stock's Best Days Are Behind It - Motley Fool",
+          "url": "https://www.fool.com/investing/2026/04/27/prediction-intel-stocks-best-days-are-behind-it-an/",
+          "source": "fool.com",
+          "publish_date": "2026-04-27",
+          "stance": "bearish"
+        }
+      ]
+    }
+  ]
+}

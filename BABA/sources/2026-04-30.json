@@ -1,0 +1,136 @@
+{
+  "date": "2026-04-30",
+  "analysis_time": "2026-04-30T20:17:00-PDT",
+  "info_coverage": {
+    "from": "2025-03",
+    "to": "2026-04-30"
+  },
+  "queries": [
+    {
+      "query": "Alibaba BABA stock analysis 2026 buy sell",
+      "timestamp": "2026-04-30T20:17:30-PDT",
+      "tool": "web_fetch",
+      "results": [
+        {
+          "title": "Alibaba Stock Has Fallen 31% From Its Highs. Is BABA a Buy in 2026?",
+          "url": "https://www.tikr.com/blog/alibaba-stock-has-fallen-31-from-its-highs-is-baba-a-buy-in-2026",
+          "source": "tikr.com",
+          "publish_date": "2026-04",
+          "stance": "bullish"
+        }
+      ]
+    },
+    {
+      "query": "阿里巴巴2025财报 2026Q3业绩 AI投资 即时零售",
+      "timestamp": "2026-04-30T20:18:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "A股港股齐下红包雨，领头羊",
+          "url": "https://finance.sina.com.cn/wm/2026-03-25/doc-inhseyvx9702285.shtml",
+          "source": "sina.com.cn",
+          "publish_date": "2026-03-25",
+          "stance": "bullish"
+        },
+        {
+          "title": "港股互联网ETF下探近7个月新低",
+          "url": "http://www.bjzyxd.com/news/965a1299022.html",
+          "source": "bjzyxd.com",
+          "publish_date": "2026-04",
+          "stance": "neutral"
+        },
+        {
+          "title": "2026年港股本轮回购潮创五年新高",
+          "url": "https://post.smzdm.com/p/awwg8982/",
+          "source": "smzdm.com",
+          "publish_date": "2026-04",
+          "stance": "bullish"
+        }
+      ]
+    },
+    {
+      "query": "阿里巴巴通义千问Qwen 2026 AI进展 开源模型",
+      "timestamp": "2026-04-30T20:19:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "Qwen3.5系列发布",
+          "url": "https://qwenlm.github.io/blog/",
+          "source": "qwenlm.github.io",
+          "publish_date": "2026-03~04",
+          "stance": "company_official"
+        }
+      ]
+    },
+    {
+      "query": "中国电商市场份额 2025 淘宝抖音拼多多",
+      "timestamp": "2026-04-30T20:20:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "中国电商市场份额分析",
+          "url": "multiple sources",
+          "source": "industry reports",
+          "publish_date": "2026-03~04",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "query": "阿里巴巴 1260H清单 ADR退市风险 港股上市",
+      "timestamp": "2026-04-30T20:21:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "Pentagon 1260H list Alibaba",
+          "url": "multiple news sources",
+          "source": "Reuters, Bloomberg",
+          "publish_date": "2026-02-13",
+          "stance": "bearish"
+        }
+      ]
+    },
+    {
+      "query": "美中关税 2026 中国科技公司影响",
+      "timestamp": "2026-04-30T20:22:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "US-China tariff impact on Chinese tech",
+          "url": "multiple sources",
+          "source": "Reuters, WSJ",
+          "publish_date": "2026-04",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "query": "阿里巴巴 云智能 收入增长 AI收入 2026",
+      "timestamp": "2026-04-30T20:23:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "Alibaba Cloud AI revenue growth",
+          "url": "multiple sources",
+          "source": "earnings reports",
+          "publish_date": "2026-03-19",
+          "stance": "company_official"
+        }
+      ]
+    },
+    {
+      "query": "中国即时零售 美团 饿了么 竞争 2026",
+      "timestamp": "2026-04-30T20:24:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "即时零售竞争格局",
+          "url": "multiple sources",
+          "source": "36kr, industry reports",
+          "publish_date": "2026-03",
+          "stance": "neutral"
+        }
+      ]
+    }
+  ]
+}

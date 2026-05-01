@@ -1,0 +1,92 @@
+{
+  "date": "2026-04-29",
+  "analysis_time": "2026-04-29T18:47-19:15-PDT",
+  "info_coverage": {
+    "from": "2025-04-29",
+    "to": "2026-04-29"
+  },
+  "queries": [
+    {
+      "query": "NVIDIA NVDA Q1 2026 earnings results revenue guidance",
+      "timestamp": "2026-04-29T18:48-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "NVIDIA Announces Financial Results for First Quarter Fiscal 2026", "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2026", "source": "nvidianews.nvidia.com", "publish_date": "2025-05-28", "stance": "company_official"},
+        {"title": "NVIDIA Reports Q4'FY2026 Earnings", "url": "https://www.servethehome.com/nvidia-reports-q4-fy2026-earnings-data-center-and-proviz-drive-revenue-records/", "source": "servethehome.com", "publish_date": "2026-02-25", "stance": "neutral"},
+        {"title": "$NVDA Q1FY27 Earnings First Estimates", "url": "https://www.reddit.com/r/NvidiaStock/comments/1sw8xsf/", "source": "reddit.com", "publish_date": "2026-04-28", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "NVIDIA NVDA bear case risks valuation concern 2026",
+      "timestamp": "2026-04-29T18:49-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "The 1 Thing Nvidia Bears Keep Getting Wrong in 2026", "url": "https://www.fool.com/investing/2026/03/31/the-thing-nvidia-bears-keep-getting-wrong-in-2026/", "source": "fool.com", "publish_date": "2026-03-31", "stance": "bullish"},
+        {"title": "Nvidia Stock's Record High Masks Mounting Valuation Risks", "url": "https://www.fxleaders.com/news/2026/04/27/nvidia-nvda-stocks-record-high-masks-mounting-valuation-risks/", "source": "fxleaders.com", "publish_date": "2026-04-27", "stance": "bearish"},
+        {"title": "A theory on what's wrong with Nvidia stock — stuck in a 2026 funk", "url": "https://www.cnbc.com/2026/03/17/a-theory-on-whats-wrong-with-nvidia-stock-stuck-in-a-2026-funk.html", "source": "cnbc.com", "publish_date": "2026-03-17", "stance": "neutral"},
+        {"title": "Nvidia: Risks Continue to Loom—A Unique Value Trap", "url": "https://seekingalpha.com/article/4860550-nvidia-risks-continue-to-loom-a-unique-value-trap-for-new-investors", "source": "seekingalpha.com", "publish_date": "2026-04", "stance": "bearish"}
+      ]
+    },
+    {
+      "query": "NVIDIA Blackwell Ultra Rubin GTC 2026 roadmap strategy data center",
+      "timestamp": "2026-04-29T18:50-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "NVIDIA Roadmap 2024-2028: From Blackwell to Rubin", "url": "https://www.szwecent.com/nvidia-roadmap-2024-2028-from-blackwell-to-rubin-and-ai-supremacy/", "source": "szwecent.com", "publish_date": "2026-03", "stance": "bullish"},
+        {"title": "Beyond Blackwell: Preparing for NVIDIA Rubin Architecture", "url": "https://www.arccompute.io/arc-blog/beyond-blackwell-preparing-enterprise-data-centers-for-the-nvidia-rubin-architecture-and-the-hbm-crunch/", "source": "arccompute.io", "publish_date": "2026-03", "stance": "neutral"},
+        {"title": "Nvidia GTC 2026 Key Takeaways | Equity Insights", "url": "https://www.lighthouse-canton.com/insights/nvidias-gtc-2026-key-takeaways-equity-insights", "source": "lighthouse-canton.com", "publish_date": "2026-03", "stance": "bullish"},
+        {"title": "GTC 2026: NVIDIA's LPU Strategy and Agentic AI", "url": "https://counterpointresearch.com/en/insights/GTC-2026-NVIDIA-LPU-Strategy", "source": "counterpointresearch.com", "publish_date": "2026-03", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "NVIDIA China export controls H20 chip ban impact 2026",
+      "timestamp": "2026-04-29T18:52-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Nvidia modifies H20 chip for China to overcome US export controls", "url": "https://www.reuters.com/world/china/nvidia-modifies-h20-chip-china-overcome-us-export-controls-sources-say-2025-05-09/", "source": "reuters.com", "publish_date": "2025-05-09", "stance": "neutral"},
+        {"title": "Nvidia will stop including China in its forecasts", "url": "https://www.cnn.com/2025/06/12/tech/nvidia-ceo-china-us-ai-chip-exports", "source": "cnn.com", "publish_date": "2025-06-12", "stance": "neutral"},
+        {"title": "Nvidia H20 AI Chip Export Ban: Impact on China Revenue", "url": "https://www.ig.com/en/news-and-trade-ideas/FTSE-100-nasdaq-100-and-SP-500-drop1-250416", "source": "ig.com", "publish_date": "2025-04-16", "stance": "bearish"}
+      ]
+    },
+    {
+      "query": "NVDA stock price analyst target 2026 valuation PE ratio",
+      "timestamp": "2026-04-29T18:53-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "NVIDIA PE Ratio 2012-2026", "url": "https://www.macrotrends.net/stocks/charts/NVDA/nvidia/pe-ratio", "source": "macrotrends.net", "publish_date": "2026-04-29", "stance": "neutral"},
+        {"title": "NVDA Stock Forecast: Analyst Ratings", "url": "https://public.com/stocks/nvda/forecast-price-target", "source": "public.com", "publish_date": "2026-04", "stance": "bullish"},
+        {"title": "NVIDIA (NVDA) Stock Forecast - Investing.com", "url": "https://www.investing.com/equities/nvidia-corp-consensus-estimates", "source": "investing.com", "publish_date": "2026-04", "stance": "bullish"},
+        {"title": "NVIDIA PE ratio as of April 29, 2026 is 41.28", "url": "https://www.macrotrends.net/stocks/charts/NVDA/nvidia/pe-ratio", "source": "macrotrends.net", "publish_date": "2026-04-29", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "NVIDIA hyperscaler AI spending capex Microsoft Google Meta Amazon 2026",
+      "timestamp": "2026-04-29T18:55-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Tech AI spending approaches $700 billion in 2026", "url": "https://www.cnbc.com/2026/02/06/google-microsoft-meta-amazon-ai-cash.html", "source": "cnbc.com", "publish_date": "2026-02-06", "stance": "neutral"},
+        {"title": "Big Tech set to spend $650 billion in 2026 as AI investments soar", "url": "https://finance.yahoo.com/news/big-tech-set-to-spend-650-billion-in-2026-as-ai-investments-soar-163907630.html", "source": "yahoo.com", "publish_date": "2026-02", "stance": "bullish"},
+        {"title": "Big Tech investors to gauge payoff as AI spending set to hit $600 billion", "url": "https://www.reuters.com/business/retail-consumer/big-tech-investors-gauge-payoff-ai-spending-set-hit-600-billion-2026-04-28/", "source": "reuters.com", "publish_date": "2026-04-28", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "NVIDIA customer concentration two customers 36% revenue",
+      "timestamp": "2026-04-29T18:57-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Nvidia says two mystery customers accounted for 39% of Q2 revenue", "url": "https://techcrunch.com/2025/08/30/nvidia-says-two-mystery-customers-accounted-for-39-of-q2-revenue/", "source": "techcrunch.com", "publish_date": "2025-08-30", "stance": "neutral"},
+        {"title": "Nvidia's results beat estimates, but Wall Street wants more cash return", "url": "https://www.reuters.com/world/asia-pacific/nvidia-forecasts-first-quarter-sales-above-estimates-2026-02-25/", "source": "reuters.com", "publish_date": "2026-02-25", "stance": "neutral"},
+        {"title": "NVIDIA's Concentration Risk: 50% Revenue Tied to 4 Customers", "url": "https://www.linkedin.com/posts/kevalthakkar_nvidia-riskmanagement-investing", "source": "linkedin.com", "publish_date": "2026-02", "stance": "bearish"}
+      ]
+    },
+    {
+      "query": "NVIDIA stock macro risk tariff recession AI spending slowdown 2026",
+      "timestamp": "2026-04-29T18:58-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "The Surprising Reason Nvidia Looks Recession-Proof in 2026", "url": "https://finance.yahoo.com/news/surprising-reason-nvidia-looks-recession-230500670.html", "source": "yahoo.com", "publish_date": "2026-04", "stance": "bullish"},
+        {"title": "2026 AI Bubble Burst Risks Economic Downturn", "url": "https://www.chosun.com/english/market-money-en/2026/01/01/DIXH72W4GVA3VG6WYVBCXUIM6Y/", "source": "chosun.com", "publish_date": "2026-01-01", "stance": "bearish"}
+      ]
+    }
+  ]
+}

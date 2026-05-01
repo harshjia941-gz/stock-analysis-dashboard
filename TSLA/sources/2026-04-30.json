@@ -1,0 +1,115 @@
+{
+  "date": "2026-04-30",
+  "analysis_time": "2026-04-30T16:09:00-07:00",
+  "info_coverage": {
+    "from": "2026-01-01",
+    "to": "2026-04-30"
+  },
+  "queries": [
+    {
+      "query": "Tesla Q1 2026 earnings revenue delivery results",
+      "timestamp": "2026-04-30T16:00:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "Tesla Q1 2026 Update PDF",
+          "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q1-2026-Update.pdf",
+          "source": "tesla.com",
+          "publish_date": "2026-04",
+          "stance": "company_official"
+        },
+        {
+          "title": "Tesla Q1 2026 hits $22.38B revenue but weak deliveries",
+          "url": "https://carboncredits.com/tesla-q1-2026-hits-22-38b-revenue-but-do-weak-deliveries-and-falling-credits-expose-a-fragile-growth/",
+          "source": "carboncredits.com",
+          "publish_date": "2026-04",
+          "stance": "bearish"
+        }
+      ]
+    },
+    {
+      "query": "SpaceX xAI merger IPO 2026 latest news",
+      "timestamp": "2026-04-30T16:25:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "SpaceX confidentially files for IPO",
+          "url": "https://www.cnbc.com/2026/04/01/spacex-confidentially-files-for-ipo-setting-stage-for-record-offering.html",
+          "source": "cnbc.com",
+          "publish_date": "2026-04-01",
+          "stance": "neutral"
+        },
+        {
+          "title": "SpaceX Accelerates Record-Breaking IPO Following Trillion-Dollar xAI Merger",
+          "url": "https://satnews.com/2026/03/25/spacex-accelerates-record-breaking-ipo-following-trillion-dollar-xai-merger/",
+          "source": "satnews.com",
+          "publish_date": "2026-03-25",
+          "stance": "bullish"
+        },
+        {
+          "title": "SpaceX-xAI Merger at $1.25 Trillion Just Set the Stage",
+          "url": "https://www.fool.com/investing/2026/04/03/spacex-xai-merger-at-125t-just-set-the-stage-for-a/",
+          "source": "fool.com",
+          "publish_date": "2026-04-03",
+          "stance": "bullish"
+        },
+        {
+          "title": "SpaceX Files for Record $1.75 Trillion IPO",
+          "url": "https://markets.financialcontent.com/stocks/article/marketminute-2026-4-1-musks-galactic-ambition-spacex-files-for-record-175-trillion-ipo-following-xai-merger",
+          "source": "financialcontent.com",
+          "publish_date": "2026-04-01",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "query": "SpaceX xAI merger impact Tesla stock TSLA valuation cross-holding",
+      "timestamp": "2026-04-30T16:30:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "Muskonomy shakeup: SpaceX valuation after xAI merger nears Tesla",
+          "url": "https://www.cnbc.com/2026/02/03/muskonomy-shakeup-spacex-valuation-after-xai-merger-nears-tesla.html",
+          "source": "cnbc.com",
+          "publish_date": "2026-02-03",
+          "stance": "neutral"
+        },
+        {
+          "title": "The Merger That Changes Everything: SpaceX thesis update",
+          "url": "https://macronotes.substack.com/p/the-merger-that-changes-everything",
+          "source": "macronotes.substack.com",
+          "publish_date": "2026-02",
+          "stance": "bullish"
+        },
+        {
+          "title": "SpaceX xAI merger makes analysts ponder Tesla's future",
+          "url": "https://seekingalpha.com/news/4546114-spacex-xai-merger-makes-analysts-ponder-benefits-challenges-and-teslas-future",
+          "source": "seekingalpha.com",
+          "publish_date": "2026-02",
+          "stance": "neutral"
+        },
+        {
+          "title": "Analyst warns SpaceX merger could erase $750B in value",
+          "url": "https://www.msn.com/en-us/money/topstocks/tesla-stock-slips-premarket-analyst-warns-spacex-merger-could-erase-750b-in-value/ar-AA1ZczJu",
+          "source": "msn.com",
+          "publish_date": "2026",
+          "stance": "bearish"
+        }
+      ]
+    },
+    {
+      "query": "Tesla SpaceX merger prediction analyst Wedbush 2026",
+      "timestamp": "2026-04-30T16:35:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {
+          "title": "Possible Tesla SpaceX Merger Reshapes AI Story",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/possible-tesla-spacex-merger-reshapes-010924649.html",
+          "source": "yahoo.com",
+          "publish_date": "2026",
+          "stance": "neutral"
+        }
+      ]
+    }
+  ]
+}

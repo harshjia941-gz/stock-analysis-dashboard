@@ -1,0 +1,122 @@
+{
+  "date": "2026-04-30",
+  "analysis_time": "2026-04-30T19:30:00-07:00",
+  "info_coverage": {
+    "from": "2025-05",
+    "to": "2026-04-30"
+  },
+  "queries": [
+    {
+      "query": "Pinduoduo 拼多多 domestic China market share 2025 competition Alibaba JD Douyin",
+      "timestamp": "2026-04-30T19:20:00-07:00",
+      "tool": "brave",
+      "results": [
+        {
+          "title": "China Shopping App Revenue and Usage Statistics (2026)",
+          "url": "https://www.businessofapps.com/data/china-ecommerce-market/",
+          "source": "businessofapps.com",
+          "publish_date": "2026",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "query": "PDD Holdings Q1 2026 earnings guidance outlook Temu strategy pivot semi-managed",
+      "timestamp": "2026-04-30T19:22:00-07:00",
+      "tool": "brave",
+      "results": [
+        {
+          "title": "PDD Holdings (PDD) Earnings Dates, Call Summary & Reports",
+          "url": "https://www.tipranks.com/stocks/pdd/earnings",
+          "source": "tipranks.com",
+          "publish_date": "2026",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "query": "China consumer spending 2025 2026 deflation domestic demand weak economy",
+      "timestamp": "2026-04-30T19:25:00-07:00",
+      "tool": "brave",
+      "results": [
+        {
+          "title": "China's consumption weighed down by weak expectations",
+          "url": "https://eastasiaforum.org/2025/08/10/",
+          "source": "eastasiaforum.org",
+          "publish_date": "2025-08-10",
+          "stance": "bearish"
+        }
+      ]
+    },
+    {
+      "query": "PDD Pinduoduo 即时零售 百亿补贴 2025 2026 new strategy instant retail",
+      "timestamp": "2026-04-30T19:27:00-07:00",
+      "tool": "brave",
+      "results": [
+        {
+          "title": "Pinduoduo enters the instant retail market",
+          "url": "https://techbuzzchina.substack.com/p/pinduoduo-enters-the-instant-retail",
+          "source": "techbuzzchina.substack.com",
+          "publish_date": "2025",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "query": "Pinduoduo in 2026 Premium Platform Foreign Brands",
+      "timestamp": "2026-04-30T19:28:00-07:00",
+      "tool": "web_fetch",
+      "results": [
+        {
+          "title": "Pinduoduo in 2026: The Premium Platform Foreign Brands should not Ignore",
+          "url": "https://www.hicom-asia.com/pinduoduo-2026-premium-brands-china-strategy/",
+          "source": "hicom-asia.com",
+          "publish_date": "2026",
+          "stance": "bullish"
+        }
+      ]
+    },
+    {
+      "query": "PDD Holdings earnings review deep dive",
+      "timestamp": "2026-04-30T19:22:00-07:00",
+      "tool": "web_fetch",
+      "results": [
+        {
+          "title": "PDD holdings earnings review and deep dive $PDD",
+          "url": "https://blog.mukundmohan.online/pdd-holdings-earnings-review-and-deep-dive-pdd/",
+          "source": "blog.mukundmohan.online",
+          "publish_date": "2026-03-26",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "query": "PDD Holdings Global Pivot Research Feature",
+      "timestamp": "2026-04-30T19:22:00-07:00",
+      "tool": "web_fetch",
+      "results": [
+        {
+          "title": "The Global Pivot: A Research Feature on PDD Holdings (Nasdaq: PDD)",
+          "url": "https://markets.chroniclejournal.com/chroniclejournal/article/finterra-2026-3-25-the-global-pivot-a-research-feature-on-pdd-holdings-nasdaq-pdd",
+          "source": "chroniclejournal.com",
+          "publish_date": "2026-03-25",
+          "stance": "bullish"
+        }
+      ]
+    },
+    {
+      "query": "Temu Amazon cross-border e-commerce market share 2025",
+      "timestamp": "2026-04-30T19:30:00-07:00",
+      "tool": "web_fetch",
+      "results": [
+        {
+          "title": "Temu Matches Amazon in 2025 Cross-Border E-Commerce Market Share",
+          "url": "https://www.indexbox.io/blog/temu-matches-amazon-in-2025-cross-border-e-commerce-market-share/",
+          "source": "indexbox.io",
+          "publish_date": "2026-01-14",
+          "stance": "neutral"
+        }
+      ]
+    }
+  ]
+}

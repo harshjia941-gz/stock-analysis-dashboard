@@ -1,0 +1,122 @@
+{
+  "date": "2026-04-30",
+  "analysis_time": "2026-04-29T22:00:00-PDT",
+  "info_coverage": {
+    "from": "2025-04",
+    "to": "2026-04-29"
+  },
+  "queries": [
+    {
+      "query": "AMD stock analyst ratings price target 2026",
+      "timestamp": "2026-04-29T22:05:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "AMD Stock Forecast: Analyst Ratings", "url": "https://public.com/stocks/amd/forecast-price-target", "source": "public.com", "publish_date": "2026-04", "stance": "neutral"},
+        {"title": "AMD Stock Forecast and Price Target 2026", "url": "https://www.marketbeat.com/stocks/NASDAQ/AMD/forecast/", "source": "marketbeat.com", "publish_date": "2026-04", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "AMD Q4 2025 earnings revenue data center",
+      "timestamp": "2026-04-29T22:06:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "AMD Reports Q4 and Full Year 2025 Financial Results", "url": "https://www.amd.com/en/newsroom/press-releases/2026-2-3-amd-reports-fourth-quarter-and-full-year-2025-fina.html", "source": "amd.com", "publish_date": "2026-02-03", "stance": "company_official"},
+        {"title": "AMD Q4 2025 Earnings Analysis", "url": "https://finovian.com/category/earnings/amd-q4-2025-earnings-analysis/", "source": "finovian.com", "publish_date": "2026-02", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "AMD MI450 MI455X Helios data center GPU 2026",
+      "timestamp": "2026-04-29T22:07:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "AMD next-generation AI chips set to power 2026 data center growth", "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/03/amd-s-next-generation-ai-chips-set-to-power-2026-data-center-growth", "source": "spglobal.com", "publish_date": "2026-03", "stance": "bullish"},
+        {"title": "AMD Helios vs NVIDIA Rubin", "url": "https://investor.wedbush.com/wedbush/article/tokenring-2026-1-15-the-yotta-scale-showdown-amd-helios-vs-nvidia-rubin", "source": "wedbush.com", "publish_date": "2026-01", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "AMD export controls China chip tariffs 2026",
+      "timestamp": "2026-04-29T22:08:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Chip Security Act Puts AMD Export Controls And Valuation In Focus", "url": "https://finance.yahoo.com/sectors/technology/articles/chip-security-act-puts-amd-090431586.html", "source": "yahoo.com", "publish_date": "2026-04", "stance": "bearish"}
+      ]
+    },
+    {
+      "query": "AMD Meta OpenAI partnership hyperscaler custom chips",
+      "timestamp": "2026-04-29T22:09:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Amazon custom chips get a boost from Meta", "url": "https://www.cnbc.com/2026/04/24/amazon-custom-chips-get-a-boost-from-meta.html", "source": "cnbc.com", "publish_date": "2026-04-24", "stance": "neutral"},
+        {"title": "AMD MI450 Chip Just Landed Its First Mega-Deal", "url": "https://finance.yahoo.com/news/amds-mi450-chip-just-landed-180850062.html", "source": "yahoo.com", "publish_date": "2026-04", "stance": "bullish"},
+        {"title": "AMD and Meta Announce Expanded Strategic Partnership", "url": "https://www.amd.com/en/newsroom/press-releases/2026-2-24-amd-and-meta-announce-expanded-strategic-partnersh.html", "source": "amd.com", "publish_date": "2026-02-24", "stance": "company_official"},
+        {"title": "AMD and OpenAI Strategic Partnership", "url": "https://www.amd.com/en/newsroom/press-releases/2025-10-6-amd-and-openai-announce-strategic-partnership-to-de.html", "source": "amd.com", "publish_date": "2025-10-06", "stance": "company_official"}
+      ]
+    },
+    {
+      "query": "AMD server CPU market share EPYC Turin 2026",
+      "timestamp": "2026-04-29T22:10:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "AMD Server CPU Availability Tightens for 2026", "url": "https://www.fusionww.com/insights/amd-server-cpu-availability-tightens-for-2026-planning", "source": "fusionww.com", "publish_date": "2026", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "AMD Q1 2026 earnings date expectations",
+      "timestamp": "2026-04-29T22:11:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "AMD to Report Q1 2026 Financial Results", "url": "https://ir.amd.com/news-events/press-releases/detail/1282/amd-to-report-fiscal-first-quarter-2026-financial-results", "source": "amd.com", "publish_date": "2026", "stance": "company_official"}
+      ]
+    },
+    {
+      "query": "AMD Helios vs NVIDIA Rubin MI455X competition",
+      "timestamp": "2026-04-29T22:12:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "AMD Helios vs NVIDIA Rubin in the Battle for the 2026 AI Data Center", "url": "https://investor.wedbush.com/wedbush/article/tokenring-2026-1-15-the-yotta-scale-showdown-amd-helios-vs-nvidia-rubin", "source": "wedbush.com", "publish_date": "2026-01-15", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "AMD full year 2025 revenue $34.6 billion record",
+      "timestamp": "2026-04-29T22:13:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "AMD Reports Q4 and Full Year 2025", "url": "https://www.amd.com/en/newsroom/press-releases/2026-2-3-amd-reports-fourth-quarter-and-full-year-2025-fina.html", "source": "amd.com", "publish_date": "2026-02-03", "stance": "company_official"}
+      ]
+    },
+    {
+      "query": "AMD PE ratio valuation 2026",
+      "timestamp": "2026-04-29T22:14:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "AMD PE Ratio", "url": "https://www.financecharts.com/stocks/AMD/value/pe-ratio", "source": "financecharts.com", "publish_date": "2026-04-28", "stance": "neutral"},
+        {"title": "AMD PE Ratio 2012-2025", "url": "https://www.macrotrends.net/stocks/charts/AMD/amd/pe-ratio", "source": "macrotrends.net", "publish_date": "2026-04-29", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "Samsung AMD HBM4 collaboration MI455X",
+      "timestamp": "2026-04-29T22:15:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Samsung AMD to Fortify Both Logic and Memory Supply Chains", "url": "https://futurumgroup.com/insights/can-amd-strengthen-both-logic-and-memory-supply-chains-with-samsung/", "source": "futurumgroup.com", "publish_date": "2026", "stance": "neutral"},
+        {"title": "Samsung and AMD Expand Strategic Collaboration", "url": "https://www.amd.com/en/newsroom/press-releases/2026-3-18-samsung-and-amd-expand-strategic-collaboratio.html", "source": "amd.com", "publish_date": "2026-03-18", "stance": "company_official"}
+      ]
+    },
+    {
+      "query": "ROCm vs CUDA performance 2026",
+      "timestamp": "2026-04-29T22:16:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "ROCm vs CUDA: Which GPU Computing System Wins in April 2026?", "url": "https://www.thundercompute.com/blog/rocm-vs-cuda-gpu-computing", "source": "thundercompute.com", "publish_date": "2026-04", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "AI infrastructure spending 2026 TSMC ASML forecast",
+      "timestamp": "2026-04-29T22:17:00-PDT",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "Strong ASML, TSMC forecasts signal AI spending boom is intact", "url": "https://finance.yahoo.com/sectors/technology/articles/strong-asml-tsmc-forecasts-signal-104833111.html", "source": "yahoo.com", "publish_date": "2026-04", "stance": "bullish"}
+      ]
+    }
+  ]
+}

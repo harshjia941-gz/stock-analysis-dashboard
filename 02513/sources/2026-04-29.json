@@ -1,0 +1,85 @@
+{
+  "date": "2026-04-29",
+  "analysis_time": "2026-04-29T18:13:00-07:00",
+  "info_coverage": {
+    "from": "2026-01-08",
+    "to": "2026-04-29"
+  },
+  "queries": [
+    {
+      "query": "智谱 02513 港股 2026年 业绩 财报 营收",
+      "timestamp": "2026-04-29T18:13:30-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "智谱再涨价10%并发布GLM-5.1，股价拉升！", "url": "https://wallstreetcn.com/articles/3769464", "source": "wallstreetcn.com", "publish_date": "2026-04-09", "stance": "bullish"},
+        {"title": "智谱领涨港股AI应用股盘中涨超35%", "url": "https://www.stcn.com/article/detail/3720417.html", "source": "stcn.com", "publish_date": "2026-04-01", "stance": "bullish"},
+        {"title": "启明星| 中国AGI的开拓者与引领者智谱成功登陆香港交易所", "url": "https://www.qimingvc.com/cn/news/...", "source": "qimingvc.com", "publish_date": "2026-01-08", "stance": "company_official"},
+        {"title": "智谱AI开放全额退款通道涉GLM-5改版受影响用户", "url": "https://unifuncs.com/s/vXrgQzbY", "source": "unifuncs.com", "publish_date": "2026-02-21", "stance": "neutral"},
+        {"title": "智谱AI深度调研报告", "url": "https://unifuncs.com/s/LA1jJvUS", "source": "unifuncs.com", "publish_date": "2026-04", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "智谱AI GLM-5 产品 战略 AutoGLM 商业化 2026",
+      "timestamp": "2026-04-29T18:14:30-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "股价暴涨32%！GLM-5登顶全球开源第一", "url": "https://hub.baai.ac.cn/view/52533", "source": "baai.ac.cn", "publish_date": "2026-02", "stance": "bullish"},
+        {"title": "GLM-5封神，智谱市值五天翻倍", "url": "https://wallstreetcn.com/articles/3765661", "source": "wallstreetcn.com", "publish_date": "2026-02", "stance": "bullish"},
+        {"title": "对话智谱董事长刘德兵", "url": "http://www.iceo.com.cn/article/968d415b-d475-4a26-8482-02cc9e56411f", "source": "iceo.com.cn", "publish_date": "2026-01-08", "stance": "company_official"},
+        {"title": "智谱冲破2000亿的秘密：为什么中国AI终于敢涨价了？", "url": "https://www.donews.com/article/detail/5458/97228.html", "source": "donews.com", "publish_date": "2026-04", "stance": "bullish"},
+        {"title": "3000亿港元AI巨头发力AI编程公开GLM-5技术细节", "url": "https://www.cls.cn/detail/2293424", "source": "cls.cn", "publish_date": "2026-04", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "智谱 02513 股价 估值 市值 分析师 目标价 2026年4月",
+      "timestamp": "2026-04-29T18:15:30-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "雪球 智谱(02513) 股价讨论", "url": "https://xueqiu.com/S/02513", "source": "xueqiu.com", "publish_date": "2026-04-23", "stance": "neutral"},
+        {"title": "中金升智谱目标价至900元 API年度经常性收入大超预期", "url": "https://www.aastocks.com/...", "source": "aastocks.com", "publish_date": "2026-04-01", "stance": "bullish"},
+        {"title": "智谱飙升超13%再创新高市值突破4300亿", "url": "https://m.jrj.com.cn/...", "source": "jrj.com.cn", "publish_date": "2026-04-09", "stance": "bullish"},
+        {"title": "中金：维持智谱跑赢行业评级 上调目标价至900港元", "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-04-01/...", "source": "sina.com.cn", "publish_date": "2026-04-01", "stance": "bullish"},
+        {"title": "智谱逆市上涨8.22% 机构指结构性受益者", "url": "https://www.hstong.com/...", "source": "hstong.com", "publish_date": "2026-04-23", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "智谱 02513 亏损 盈利 现金流 研发费用 2025年报",
+      "timestamp": "2026-04-29T18:17:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "智谱到底靠谱不靠谱？", "url": "https://news.qq.com/rain/a/20260407A01R2J00", "source": "qq.com", "publish_date": "2026-04-07", "stance": "neutral"},
+        {"title": "7个亿营收4000亿市值，智谱堪称港股泡沫之王", "url": "https://finance.sina.com.cn/wm/2026-04-03/...", "source": "sina.com.cn (巴伦周刊)", "publish_date": "2026-04-03", "stance": "bearish"},
+        {"title": "观点直击| 智谱首份财报：47亿亏损与算力瓶颈下的突围", "url": "https://www.moomoo.com/hans/news/post/67724017", "source": "moomoo.com", "publish_date": "2026-04", "stance": "neutral"},
+        {"title": "智谱：2025年收入翻倍增长131.9%，净亏损扩大59.5%", "url": "https://wallstreetcn.com/articles/3768900", "source": "wallstreetcn.com", "publish_date": "2026-03-31", "stance": "neutral"}
+      ]
+    },
+    {
+      "query": "智谱 02513 瑞银 900 目标价 分析师 研报 2026年4月",
+      "timestamp": "2026-04-29T18:19:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "瑞银：首予智谱买入评级目标价1,160港元", "url": "https://wap.eastmoney.com/a/202604213712215376.html", "source": "eastmoney.com", "publish_date": "2026-04-21", "stance": "bullish"},
+        {"title": "瑞银评智谱--中国版Anthropic", "url": "https://www.hstong.com/news/detail/26042110224893386", "source": "hstong.com", "publish_date": "2026-04-21", "stance": "bullish"}
+      ]
+    },
+    {
+      "query": "中国AI大模型行业 2026年 竞争格局 DeepSeek 字节 百度 智谱 市场份额",
+      "timestamp": "2026-04-29T18:18:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "一张坐标系，拆解五家国产大模型玩家明牌与暗牌", "url": "https://news.pedaily.cn/202604/562883.shtml", "source": "pedaily.cn", "publish_date": "2026-04", "stance": "neutral"},
+        {"title": "智谱走到分水岭，我对大模型下半场的几点思考", "url": "https://m.ofweek.com/ai/2026-03/ART-201712-8500-30683469.html", "source": "ofweek.com", "publish_date": "2026-03", "stance": "neutral"},
+        {"title": "阿里腾讯字节百度，打响大模型生态战", "url": "https://m.36kr.com/p/3671807302497026", "source": "36kr.com", "publish_date": "2026-04", "stance": "neutral"},
+        {"title": "宏大叙事与现实账单的撕裂", "url": "https://caifuhao.eastmoney.com/news/20260421083752362289470", "source": "eastmoney.com", "publish_date": "2026-04-21", "stance": "bearish"}
+      ]
+    },
+    {
+      "query": "智谱 02513 Time 时代杂志 最具影响力AI公司 2026年4月",
+      "timestamp": "2026-04-29T18:21:00-07:00",
+      "tool": "web-search-prime",
+      "results": [
+        {"title": "阿里、字节跳动，入选美国《时代杂志》2026年十大最具影响力AI公司", "url": "https://finance.sina.com.cn/wm/2026-04-28/...", "source": "sina.com.cn", "publish_date": "2026-04-28", "stance": "bullish"}
+      ]
+    }
+  ]
+}
